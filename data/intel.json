@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T16:11:37.499299Z",
-  "updated_london": "15 Dec 2026, 16:11 GMT",
+  "generated_at": "2026-12-16T09:56:38.500532Z",
+  "updated_london": "16 Dec 2026, 09:56 GMT",
   "timezone": "Europe/London",
   "sample": false,
   "stale": false,
@@ -26,6 +26,141 @@
   ],
   "mood": null,
   "news": [
+    {
+      "id": "alpaca-145358967",
+      "headline": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
+      "summary": "Microsoft President Brad Smith has cautioned that AI-related cyber incidents could disrupt essential services, such as water and electricity, within the next 60 days.",
+      "source": "fiscal.ai",
+      "url": "https://goachronicle.com/microsoft-warns-ai-could-disrupt-water-food-and-power-systems-within-60-days/",
+      "symbols": [
+        "MSFT"
+      ],
+      "published_at": "2026-12-16T03:01:42Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-145355833",
+      "headline": "Microsoft Releases Security Update for Internet Information Services (IIS)",
+      "summary": "Microsoft has issued a security update to address a vulnerability in its Internet Information Services (IIS) web server software.",
+      "source": "fiscal.ai",
+      "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
+      "symbols": [
+        "MSFT"
+      ],
+      "published_at": "2026-12-16T01:01:31Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-145355408",
+      "headline": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
+      "summary": "The Teamsters union organized simultaneous walkouts across three Amazon facilities in a single region, marking a new development in labor organizing efforts.",
+      "source": "fiscal.ai",
+      "url": "https://hoodline.com/2026/12/redlands-amazon-workers-walk-out-launch-teamsters-push-across-three-inland-empire-sites/",
+      "symbols": [
+        "AMZN"
+      ],
+      "published_at": "2026-12-16T00:01:32Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-145075031",
+      "headline": "JPMorgan Chase Declares Preferred Stock Dividends",
+      "summary": "JPMorgan Chase & Co. has announced the declaration of dividends on its outstanding Series CC preferred stock.",
+      "source": "fiscal.ai",
+      "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-15T21:31:34Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-144919046",
+      "headline": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
+      "summary": "JPMorgan Chase disclosed a 1.47% credit card charge-off rate for the month of November 2026 in a recent SEC filing.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/flash/1007637126/jpmorgan-chase-co-credit-card-charge-off-rate-1-47",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-15T20:01:32Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-144816009",
+      "headline": "UK Regulator Finds Apple Effectively Executing App Store Commitments",
+      "summary": "The UK Competition and Markets Authority (CMA) reported that Apple is effectively meeting its commitments regarding fair treatment of application developers in its App Store.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007655528/apple-google-executing-app-store-commitments-effectively-uk-regulator-says",
+      "symbols": [
+        "AAPL"
+      ],
+      "published_at": "2026-12-15T19:01:45Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-144816008",
+      "headline": "Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities",
+      "summary": "Amazon has expanded its 'Amazon Now' 30-minute delivery service to more than 300 communities across the United States.",
+      "source": "fiscal.ai",
+      "url": "https://www.pymnts.com/news/delivery/2026/amazon-expands-30-minute-delivery-over-300-communities/",
+      "symbols": [
+        "AMZN"
+      ],
+      "published_at": "2026-12-15T19:01:42Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-144816007",
+      "headline": "Hyperquake Completes Experience Design for Microsoft Experience Center One",
+      "summary": "Independent agency Hyperquake has delivered immersive experience design, including UX and motion content, for Microsoft's invite-only destination on its Redmond campus.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/hyperquake-delivers-immersive-experience-design-for-microsoft-experience-center-one-302967430.html",
+      "symbols": [
+        "MSFT"
+      ],
+      "published_at": "2026-12-15T19:01:41Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-144816004",
+      "headline": "Chase Announces Q1 2027 Rewards Categories for Freedom Credit Cards",
+      "summary": "Chase has announced that Freedom and Freedom Flex cardmembers can earn 5% cash back on grocery store and streaming service purchases from January 1 through March 31, 2027.",
+      "source": "fiscal.ai",
+      "url": "https://www.barchart.com/press-releases/9288683/chase-freedom-offers-5-cash-back-on-grocery-stores-and-top-streaming-services-in-q1-2027",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-15T19:01:35Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
     {
       "id": "alpaca-144551441",
       "headline": "JPMorgan Chase Bank Co-Originates $90.3 Million Loan for Miami Office Campus",
@@ -130,141 +265,6 @@
       "sentiment_label": null,
       "origin": "alpaca",
       "sample": false
-    },
-    {
-      "id": "alpaca-144345152",
-      "headline": "Microsoft to End Legacy BIOS Boot Support in Future Windows 11 Releases",
-      "summary": "Microsoft has announced plans to phase out support for Legacy BIOS booting in future versions of Windows 11, requiring UEFI firmware for upcoming releases.",
-      "source": "fiscal.ai",
-      "url": "https://www.systemtek.co.uk/2026/12/microsoft-to-end-legacy-bios-boot-support-in-future-windows-11-releases-from-2027/",
-      "symbols": [
-        "MSFT"
-      ],
-      "published_at": "2026-12-15T12:31:35Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144321556",
-      "headline": "Tesla Assisted Driving Receives EU-Wide Approval",
-      "summary": "Tesla announced that EU member states have voted to approve the rollout of its assisted driving system across the European Union.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/tesla-says-eu-countries-approve-assisted-driving-shares-up-pre-bell-ce7850ded181ff22",
-      "symbols": [
-        "TSLA"
-      ],
-      "published_at": "2026-12-15T11:33:07Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144321137",
-      "headline": "NVIDIA Extends Payment Terms for Key Cloud Partners",
-      "summary": "NVIDIA has reportedly allowed major cloud customers, including Amazon and Meta, to delay payments for AI chip purchases.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850ded18af721",
-      "symbols": [
-        "NVDA"
-      ],
-      "published_at": "2026-12-15T11:32:04Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144321136",
-      "headline": "NVIDIA Halts Shipments of Lower-End Chips to China",
-      "summary": "NVIDIA has reportedly stopped the shipment of certain lower-end chip models to the Chinese market.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/nvidia-halts-shipments-of-lower-end-chips-to-china-ce7850dede80f22d",
-      "symbols": [
-        "NVDA"
-      ],
-      "published_at": "2026-12-15T11:32:04Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144320756",
-      "headline": "Microsoft Releases Emergency Windows 11 Hotpatch",
-      "summary": "Microsoft has issued an emergency out-of-band hotpatch, KB5144098, to resolve a startup issue affecting certain enterprise devices running Windows 11.",
-      "source": "fiscal.ai",
-      "url": "https://www.systemtek.co.uk/2026/12/microsoft-releases-emergency-windows-11-hotpatch-to-fix-startup-problems/",
-      "symbols": [
-        "MSFT"
-      ],
-      "published_at": "2026-12-15T11:31:44Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144320748",
-      "headline": "Meta Platforms Fined €275 Million by French Competition Authority",
-      "summary": "The French competition authority has fined Meta Platforms €275 million ($295.4 million) for abusing its dominant position in the online advertising market.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/hans/news/post/1007632547/meta-fined-275-million-euros-in-france-for-abusing-dominant",
-      "symbols": [
-        "META"
-      ],
-      "published_at": "2026-12-15T11:31:37Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144320745",
-      "headline": "Triton Digital Integrates Sounder AI with Amazon Ads for Podcast Brand Safety",
-      "summary": "Triton Digital has partnered with Amazon Ads to provide pre-bid brand safety scanning for podcast inventory within the DVA+ platform using its AI-powered Sounder technology.",
-      "source": "fiscal.ai",
-      "url": "https://www.businesswire.com/newsroom",
-      "symbols": [
-        "AMZN"
-      ],
-      "published_at": "2026-12-15T11:31:34Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144320743",
-      "headline": "Apple Launches Apple Intelligence in China with Alibaba Integration",
-      "summary": "Apple has officially launched its \"Apple Intelligence\" suite in China, featuring integration with Alibaba's Qwen large language model.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/hans/news/post/1007611294/what-can-alibaba-gain-from-integrating-qwen-into-the-iphone",
-      "symbols": [
-        "AAPL"
-      ],
-      "published_at": "2026-12-15T11:31:31Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-144236100",
-      "headline": "Tesla Ranked First in Consumer Reports 10-Year Maintenance Cost Study",
-      "summary": "Tesla tied for the top spot in a Consumer Reports study on 10-year maintenance and repair costs, with an average cost of $5,655 per vehicle.",
-      "source": "fiscal.ai",
-      "url": "https://www.basenor.com/blogs/news/tesla-ranks-1-for-10-year-maintenance-costs-at-5-655-consumer-reports-finds",
-      "symbols": [
-        "TSLA"
-      ],
-      "published_at": "2026-12-15T03:01:28Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
     }
   ],
   "movers": {
@@ -355,110 +355,6 @@
     ]
   },
   "earnings": [
-    {
-      "symbol": "GOOGL",
-      "quarter": "2026Q3",
-      "reported_date": "2026-10-28",
-      "fiscal_date_ending": "2026-09-30",
-      "reported_eps": "2.12",
-      "estimated_eps": "2.94",
-      "surprise_percentage": "-27.8912",
-      "summary": {
-        "method": "extractive",
-        "llm": null,
-        "sentiment_score": 0.3611,
-        "sentiment_label": "Bullish",
-        "turn_count": 36,
-        "overview": "Q3 was a strong quarter for Alphabet. Our deep full-stack approach is driving momentum across the business with many opportunities ahead.",
-        "quotes": [
-          {
-            "role": "CEO",
-            "speaker": "Sundar Pichai",
-            "title": "CEO",
-            "text": "Our first-party model APIs are now processing nearly 32 billion tokens per minute, 40% more than last quarter and more than 4x what we processed a year ago.",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          },
-          {
-            "role": "CFO",
-            "speaker": "Anat Ashkenazi",
-            "title": "CFO",
-            "text": "Our full-year 2026 CapEx guidance range of $195 billion to $205 billion remains unchanged.",
-            "sentiment": 0.7,
-            "sentiment_label": "Bullish"
-          }
-        ],
-        "bullish": {
-          "speaker": "Sundar Pichai",
-          "title": "CEO",
-          "role": "CEO",
-          "text": "Q3 was a strong quarter for Alphabet.",
-          "sentiment": 0.9,
-          "sentiment_label": "Bullish"
-        },
-        "bearish": {
-          "speaker": "Anat Ashkenazi",
-          "title": "CFO",
-          "role": "CFO",
-          "text": "And on the second question, with regards to my comments, I believe you're referring to the outlook with regards to Search.",
-          "sentiment": 0.1,
-          "sentiment_label": "Neutral"
-        }
-      },
-      "sample": false
-    },
-    {
-      "symbol": "AMZN",
-      "quarter": "2026Q3",
-      "reported_date": "2026-10-29",
-      "fiscal_date_ending": "2026-09-30",
-      "reported_eps": "1.89",
-      "estimated_eps": "2.01",
-      "surprise_percentage": "-5.9701",
-      "summary": {
-        "method": "extractive",
-        "llm": null,
-        "sentiment_score": 0.34,
-        "sentiment_label": "Somewhat-Bullish",
-        "turn_count": 25,
-        "overview": "We're reporting $201.9 billion in revenue, up 12% year-over-year. Operating income was $28.1 billion, up 61% year-over-year.",
-        "quotes": [
-          {
-            "role": "CEO",
-            "speaker": "Andy Jassy",
-            "title": "CEO",
-            "text": "First, we shifted Prime Day into Q2 for most countries, moving significant sales and ad revenue that were in Q3 2025 into Q2 2026, a tailwind to our Q2 2026 rate and a headwind to Q3 2026.",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          },
-          {
-            "role": "CFO",
-            "speaker": "Brian Olsavsky",
-            "title": "CFO",
-            "text": "Worldwide revenue was $201.9 billion, a 12% increase year-over-year, and a 13% increase year-over-year excluding the impact of foreign exchange.",
-            "sentiment": 0.8,
-            "sentiment_label": "Bullish"
-          }
-        ],
-        "bullish": {
-          "speaker": "Andy Jassy",
-          "title": "CEO",
-          "role": "CEO",
-          "text": "We're reporting $201.9 billion in revenue, up 12% year-over-year.",
-          "sentiment": 0.9,
-          "sentiment_label": "Bullish"
-        },
-        "bearish": {
-          "speaker": "Brian Olsavsky",
-          "title": "CFO",
-          "role": "CFO",
-          "text": "Justin, on your question about fuel and line-haul inflation, I would say I don't have an exact number for you, but it is higher in Q4 than it was in Q3.",
-          "sentiment": -0.1,
-          "sentiment_label": "Neutral"
-        }
-      },
-      "sample": false
-    },
     {
       "symbol": "META",
       "quarter": "2026Q3",
@@ -558,6 +454,110 @@
           "role": "CFO",
           "text": "I think people take this very simply: that you can—if the software can be solved, it's not because—I mean, I'll let Ashok get into it.",
           "sentiment": 0.0,
+          "sentiment_label": "Neutral"
+        }
+      },
+      "sample": false
+    },
+    {
+      "symbol": "GOOGL",
+      "quarter": "2026Q3",
+      "reported_date": "2026-10-28",
+      "fiscal_date_ending": "2026-09-30",
+      "reported_eps": "2.12",
+      "estimated_eps": "2.94",
+      "surprise_percentage": "-27.8912",
+      "summary": {
+        "method": "extractive",
+        "llm": null,
+        "sentiment_score": 0.3611,
+        "sentiment_label": "Bullish",
+        "turn_count": 36,
+        "overview": "Q3 was a strong quarter for Alphabet. Our deep full-stack approach is driving momentum across the business with many opportunities ahead.",
+        "quotes": [
+          {
+            "role": "CEO",
+            "speaker": "Sundar Pichai",
+            "title": "CEO",
+            "text": "Our first-party model APIs are now processing nearly 32 billion tokens per minute, 40% more than last quarter and more than 4x what we processed a year ago.",
+            "sentiment": 0.9,
+            "sentiment_label": "Bullish"
+          },
+          {
+            "role": "CFO",
+            "speaker": "Anat Ashkenazi",
+            "title": "CFO",
+            "text": "Our full-year 2026 CapEx guidance range of $195 billion to $205 billion remains unchanged.",
+            "sentiment": 0.7,
+            "sentiment_label": "Bullish"
+          }
+        ],
+        "bullish": {
+          "speaker": "Sundar Pichai",
+          "title": "CEO",
+          "role": "CEO",
+          "text": "Q3 was a strong quarter for Alphabet.",
+          "sentiment": 0.9,
+          "sentiment_label": "Bullish"
+        },
+        "bearish": {
+          "speaker": "Anat Ashkenazi",
+          "title": "CFO",
+          "role": "CFO",
+          "text": "And on the second question, with regards to my comments, I believe you're referring to the outlook with regards to Search.",
+          "sentiment": 0.1,
+          "sentiment_label": "Neutral"
+        }
+      },
+      "sample": false
+    },
+    {
+      "symbol": "AMZN",
+      "quarter": "2026Q3",
+      "reported_date": "2026-10-29",
+      "fiscal_date_ending": "2026-09-30",
+      "reported_eps": "1.89",
+      "estimated_eps": "2.01",
+      "surprise_percentage": "-5.9701",
+      "summary": {
+        "method": "extractive",
+        "llm": null,
+        "sentiment_score": 0.34,
+        "sentiment_label": "Somewhat-Bullish",
+        "turn_count": 25,
+        "overview": "We're reporting $201.9 billion in revenue, up 12% year-over-year. Operating income was $28.1 billion, up 61% year-over-year.",
+        "quotes": [
+          {
+            "role": "CEO",
+            "speaker": "Andy Jassy",
+            "title": "CEO",
+            "text": "First, we shifted Prime Day into Q2 for most countries, moving significant sales and ad revenue that were in Q3 2025 into Q2 2026, a tailwind to our Q2 2026 rate and a headwind to Q3 2026.",
+            "sentiment": 0.9,
+            "sentiment_label": "Bullish"
+          },
+          {
+            "role": "CFO",
+            "speaker": "Brian Olsavsky",
+            "title": "CFO",
+            "text": "Worldwide revenue was $201.9 billion, a 12% increase year-over-year, and a 13% increase year-over-year excluding the impact of foreign exchange.",
+            "sentiment": 0.8,
+            "sentiment_label": "Bullish"
+          }
+        ],
+        "bullish": {
+          "speaker": "Andy Jassy",
+          "title": "CEO",
+          "role": "CEO",
+          "text": "We're reporting $201.9 billion in revenue, up 12% year-over-year.",
+          "sentiment": 0.9,
+          "sentiment_label": "Bullish"
+        },
+        "bearish": {
+          "speaker": "Brian Olsavsky",
+          "title": "CFO",
+          "role": "CFO",
+          "text": "Justin, on your question about fuel and line-haul inflation, I would say I don't have an exact number for you, but it is higher in Q4 than it was in Q3.",
+          "sentiment": -0.1,
           "sentiment_label": "Neutral"
         }
       },
@@ -670,106 +670,126 @@
   ],
   "flows": {
     "symbols": [
-      "GOOGL",
-      "AMZN"
+      "META",
+      "TSLA"
     ],
     "insider": [
       {
-        "symbol": "GOOGL",
-        "date": "2026-12-01",
-        "name": "Frances Arnold",
-        "title": "Director",
+        "symbol": "META",
+        "date": "2026-12-07",
+        "name": "Javier Olivan",
+        "title": "Chief Operating Officer",
+        "action": "Sale",
+        "code": "S",
+        "shares": "837",
+        "price": "638.48"
+      },
+      {
+        "symbol": "META",
+        "date": "2026-12-07",
+        "name": "Javier Olivan",
+        "title": "Chief Operating Officer",
+        "action": "Sale",
+        "code": "S",
+        "shares": "408",
+        "price": "638.48"
+      },
+      {
+        "symbol": "META",
+        "date": "2026-12-07",
+        "name": "Javier Olivan",
+        "title": "Chief Operating Officer",
+        "action": "Sale",
+        "code": "S",
+        "shares": "57",
+        "price": "638.48"
+      },
+      {
+        "symbol": "META",
+        "date": "2026-12-07",
+        "name": "Javier Olivan",
+        "title": "Chief Operating Officer",
         "action": "Sale",
         "code": "S",
         "shares": "82",
-        "price": "291.67"
+        "price": "638.48"
       },
       {
-        "symbol": "GOOGL",
-        "date": "2026-11-12",
-        "name": "John L. Hennessy",
-        "title": "Director",
-        "action": "Sale",
-        "code": "S",
-        "shares": "300",
-        "price": "300.0"
-      },
-      {
-        "symbol": "GOOGL",
-        "date": "2026-10-29",
-        "name": "Frances Arnold",
-        "title": "Director",
+        "symbol": "META",
+        "date": "2026-11-30",
+        "name": "Javier Olivan",
+        "title": "Chief Operating Officer",
         "action": "Sale",
         "code": "S",
         "shares": "82",
-        "price": "284.0"
+        "price": "630.99"
       },
       {
-        "symbol": "GOOGL",
-        "date": "2026-09-30",
-        "name": "Frances Arnold",
-        "title": "Director",
+        "symbol": "TSLA",
+        "date": "2026-12-07",
+        "name": "Vaibhav Taneja",
+        "title": "Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "83",
-        "price": "340.45"
+        "shares": "2897.5",
+        "price": "364.722"
       },
       {
-        "symbol": "GOOGL",
-        "date": "2026-08-28",
-        "name": "Frances Arnold",
-        "title": "Director",
+        "symbol": "TSLA",
+        "date": "2026-09-08",
+        "name": "Vaibhav Taneja",
+        "title": "Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "82",
-        "price": "337.71"
+        "shares": "2605.8",
+        "price": "360.134"
       },
       {
-        "symbol": "AMZN",
-        "date": "2026-12-01",
-        "name": "Douglas J Herrington",
-        "title": "CEO Worldwide Amazon Stores",
+        "symbol": "TSLA",
+        "date": "2026-06-08",
+        "name": "Vaibhav Taneja",
+        "title": "Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "1000",
-        "price": "254.52"
-      },
-      {
-        "symbol": "AMZN",
-        "date": "2026-11-24",
-        "name": "David Zapolsky",
-        "title": "Senior Vice President",
-        "action": "Sale",
-        "code": "S",
-        "shares": "9258",
-        "price": "252.23"
-      },
-      {
-        "symbol": "AMZN",
-        "date": "2026-11-23",
-        "name": "Andrew R Jassy",
-        "title": "Director, President and CEO",
-        "action": "Sale",
-        "code": "S",
-        "shares": "220",
-        "price": "251.5436"
+        "shares": "2605.5",
+        "price": "402.197"
       }
     ],
     "congress": [
       {
-        "symbol": "GOOGL",
+        "symbol": "META",
         "date": "2026-11-30",
-        "name": "Tommy Tuberville",
+        "name": "Maria Elvira Salazar",
         "party": "R",
-        "state": "AL",
+        "state": "FL",
+        "chamber": "House",
+        "action": "Buy",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "META",
+        "date": "2026-11-05",
+        "name": "Maria Elvira Salazar",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "action": "Buy",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "META",
+        "date": "2026-10-21",
+        "name": "Shelley Moore Capito",
+        "party": "R",
+        "state": "WV",
         "chamber": "Senate",
         "action": "Sell",
-        "amount": "$15k–$50k"
+        "amount": "$1k–$15k"
       },
       {
-        "symbol": "GOOGL",
-        "date": "2026-11-10",
-        "name": "Ro Khanna",
+        "symbol": "META",
+        "date": "2026-10-09",
+        "name": "Gilbert Ray Cisneros, Jr.",
         "party": "D",
         "state": "CA",
         "chamber": "House",
@@ -777,58 +797,38 @@
         "amount": "$1k–$15k"
       },
       {
-        "symbol": "GOOGL",
+        "symbol": "META",
+        "date": "2026-10-02",
+        "name": "Ro Khanna",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "TSLA",
         "date": "2026-11-09",
         "name": "Ro Khanna",
         "party": "D",
         "state": "CA",
         "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
+        "action": "Sell",
+        "amount": "$15k–$50k"
       },
       {
-        "symbol": "GOOGL",
-        "date": "2026-11-06",
-        "name": "William R. Keating",
-        "party": "D",
-        "state": "MA",
+        "symbol": "TSLA",
+        "date": "2026-10-02",
+        "name": "Pete Sessions",
+        "party": "R",
+        "state": "TX",
         "chamber": "House",
         "action": "Sell",
         "amount": "$15k–$50k"
       },
       {
-        "symbol": "GOOGL",
-        "date": "2026-11-04",
-        "name": "Michael A. Rulli",
-        "party": "R",
-        "state": "OH",
-        "chamber": "House",
-        "action": "Sell",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "AMZN",
-        "date": "2026-11-20",
-        "name": "John J. McGuire III",
-        "party": "R",
-        "state": "VA",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "AMZN",
-        "date": "2026-11-09",
-        "name": "Tony Wied",
-        "party": "R",
-        "state": "WI",
-        "chamber": "House",
-        "action": "Sell",
-        "amount": "$50k–$100k"
-      },
-      {
-        "symbol": "AMZN",
-        "date": "2026-11-06",
+        "symbol": "TSLA",
+        "date": "2026-09-25",
         "name": "Ro Khanna",
         "party": "D",
         "state": "CA",
@@ -839,74 +839,74 @@
     ],
     "institutional": [
       {
-        "symbol": "GOOGL",
-        "ownership": "90%",
-        "holders": "6207",
-        "increased": "2907",
-        "decreased": "2708",
+        "symbol": "META",
+        "ownership": "88%",
+        "holders": "5665",
+        "increased": "2895",
+        "decreased": "2339",
         "top": [
           {
             "name": "Vanguard Group Inc",
-            "shares": "529.0m",
-            "change": "2.43%",
+            "shares": "200.0m",
+            "change": "3.77%",
             "change_type": "increased",
             "reported": "2025-12-31"
           },
           {
             "name": "Blackrock",
-            "shares": "459.0m",
-            "change": "-0.42%",
-            "change_type": "decreased",
+            "shares": "173.6m",
+            "change": "0.14%",
+            "change_type": "increased",
             "reported": "2026-09-30"
           },
           {
             "name": "Vanguard Capital Management Llc",
-            "shares": "384.8m",
-            "change": "0.49%",
+            "shares": "144.3m",
+            "change": "0.63%",
             "change_type": "increased",
             "reported": "2026-09-30"
           },
           {
             "name": "Fmr Llc",
-            "shares": "247.7m",
-            "change": "-1.22%",
-            "change_type": "decreased",
+            "shares": "101.4m",
+            "change": "5.76%",
+            "change_type": "increased",
             "reported": "2026-09-30"
           }
         ]
       },
       {
-        "symbol": "AMZN",
-        "ownership": "76%",
-        "holders": "6583",
-        "increased": "3386",
-        "decreased": "2651",
+        "symbol": "TSLA",
+        "ownership": "50%",
+        "holders": "4654",
+        "increased": "2290",
+        "decreased": "1800",
         "top": [
           {
             "name": "Vanguard Group Inc",
-            "shares": "845.4m",
-            "change": "-0.58%",
-            "change_type": "decreased",
+            "shares": "258.9m",
+            "change": "2.59%",
+            "change_type": "increased",
             "reported": "2025-12-31"
           },
           {
             "name": "Blackrock",
-            "shares": "747.9m",
-            "change": "-0.07%",
-            "change_type": "decreased",
+            "shares": "214.2m",
+            "change": "0.04%",
+            "change_type": "increased",
             "reported": "2026-09-30"
           },
           {
             "name": "Vanguard Capital Management Llc",
-            "shares": "638.9m",
-            "change": "0.49%",
+            "shares": "184.7m",
+            "change": "0.35%",
             "change_type": "increased",
             "reported": "2026-09-30"
           },
           {
             "name": "State Street Corp",
-            "shares": "400.5m",
-            "change": "0.83%",
+            "shares": "118.8m",
+            "change": "1.12%",
             "change_type": "increased",
             "reported": "2026-09-30"
           }
