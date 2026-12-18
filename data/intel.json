@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:43:30.402574Z",
-  "updated_london": "17 Dec 2026, 02:43 GMT",
+  "generated_at": "2026-12-18T01:40:48.195537Z",
+  "updated_london": "18 Dec 2026, 01:40 GMT",
   "timezone": "Europe/London",
   "sample": false,
   "stale": false,
@@ -27,240 +27,240 @@
   "mood": null,
   "news": [
     {
-      "id": "alpaca-146239342",
-      "headline": "Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses",
-      "summary": "Meta has started rolling out its personal AI agent, Muse, to its AI-enabled smart glasses, allowing for hands-free task management.",
+      "id": "alpaca-147329827",
+      "headline": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
+      "summary": "Meta Platforms intends to launch an enterprise-focused version of its Muse AI assistant in the first half of 2027.",
       "source": "fiscal.ai",
-      "url": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/",
+      "url": "https://www.marketscreener.com/news/meta-platforms-to-launch-enterprise-version-of-muse-assistant-in-h1-2027-ce7850dddd8cf020",
       "symbols": [
         "META"
       ],
-      "published_at": "2026-12-17T01:01:24Z",
+      "published_at": "2026-12-18T01:02:11Z",
       "sentiment": null,
       "sentiment_label": null,
       "origin": "alpaca",
       "sample": false
     },
     {
-      "id": "alpaca-146018146",
-      "headline": "Four US States File Lawsuit Against Meta and Other AI Firms",
-      "summary": "Four US states have initiated legal action against Meta, Anthropic, and other AI companies, seeking to suspend the development of advanced AI models due to safety concerns.",
+      "id": "alpaca-147329243",
+      "headline": "Amazon Advances Reclaimed Water Project for Canton Data Center",
+      "summary": "Amazon is implementing a water treatment system at its Canton, Mississippi, data center campus to utilize 100% reclaimed wastewater for cooling.",
       "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/four-states-sue-anthropic-meta-other-ai-firms-to-suspend-advanced-model-development-ce7850dcda8bf72c",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424021/0/en/cdm-smith-and-amazon-advance-plans-to-power-mississippi-data-center-cooling-with-100-reclaimed-water.html",
       "symbols": [
-        "META"
+        "AMZN"
       ],
-      "published_at": "2026-12-16T21:32:48Z",
+      "published_at": "2026-12-18T00:01:22Z",
       "sentiment": null,
       "sentiment_label": null,
       "origin": "alpaca",
       "sample": false
     },
     {
-      "id": "alpaca-145817443",
-      "headline": "Tesla Applies for California Permit to Test Driverless Vehicles",
-      "summary": "Tesla has submitted an application to the California Department of Motor Vehicles to conduct testing of autonomous vehicles without a safety driver.",
+      "id": "alpaca-147164200",
+      "headline": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
+      "summary": "NVIDIA is reportedly proposing new revenue-sharing terms and seeking multi-year commitments from cloud providers for its upcoming Vera Rubin 200 chips.",
       "source": "fiscal.ai",
-      "url": "https://nl.marketscreener.com/beursnieuws/tesla-vraagt-californie-vergunning-aan-om-voertuigen-zonder-bestuurder-te-testen-ce7850dcdb81f327",
+      "url": "https://www.marketscreener.com/news/nvidia-proposing-new-revenue-sharing-model-with-cloud-providers-ce7850dddd8bf22c",
+      "symbols": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-17T22:32:00Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-147162461",
+      "headline": "New York City Council Passes Delivery Protection Act Targeting Amazon's DSP Model",
+      "summary": "The New York City Council has passed the Delivery Protection Act, a bill that regulates Amazon's Delivery Service Partner (DSP) model by requiring the company to either directly hire delivery drivers or relinquish control of its last-mile distribution network.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/teamsters-backed-delivery-protection-act-passes-in-new-york-city-council-302971282.html",
+      "symbols": [
+        "AMZN"
+      ],
+      "published_at": "2026-12-17T22:31:19Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146917772",
+      "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
+      "summary": "J.P. Morgan Asset Management published its 2026 Not-for-Profit Healthcare Investment Survey, highlighting trends in portfolio management and AI adoption.",
+      "source": "fiscal.ai",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23349/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-17T20:01:22Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146821626",
+      "headline": "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
+      "summary": "Commerce Secretary Howard Lutnick provided a timeline regarding the investigation into Megaspeed, confirming NVIDIA terminated the customer's chip supply in June 2025.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future",
+      "symbols": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-17T19:01:45Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146821621",
+      "headline": "Apple Launches Self Service Repair Program in India",
+      "summary": "Apple has expanded its Self Service Repair program to India, allowing customers to access genuine parts, tools, and manuals for device repairs.",
+      "source": "fiscal.ai",
+      "url": "https://appleosophy.com/wire/ytg44h8/",
+      "symbols": [
+        "AAPL"
+      ],
+      "published_at": "2026-12-17T19:01:42Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146821617",
+      "headline": "Microsoft Joins US Government Voluntary AI Safety Agreement",
+      "summary": "Microsoft has committed to the US government's voluntary AI safety framework, pledging to implement rigorous safety testing and internal controls for its AI models.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm",
+      "symbols": [
+        "MSFT"
+      ],
+      "published_at": "2026-12-17T19:01:34Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146821613",
+      "headline": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE)",
+      "summary": "J.P. Morgan Asset Management has launched the JPMorgan U.S. Analyst ETF (JUSE) on the Nasdaq exchange.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-17T19:01:25Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146568453",
+      "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
+      "summary": "Meta Platforms is introducing monthly AI token budgets for full-time employees starting in January to manage and reduce artificial intelligence operational costs.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007891099/market-chatter-meta-platforms-launches-ai-limits-for-employees-to",
+      "symbols": [
+        "META"
+      ],
+      "published_at": "2026-12-17T16:01:41Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146568452",
+      "headline": "JPMorgan Chase Increases Stake in Vistry Group",
+      "summary": "JPMorgan Chase & Co. disclosed an increase in its total interest in Vistry Group to 6.42% through a regulatory filing.",
+      "source": "fiscal.ai",
+      "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-17T16:01:39Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146568449",
+      "headline": "Amazon Opposes New York City Legislative Ordinance",
+      "summary": "Amazon is actively lobbying against proposed legislation in New York City, citing concerns over the ordinance's impact on its operations.",
+      "source": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html",
+      "symbols": [
+        "AMZN"
+      ],
+      "published_at": "2026-12-17T16:01:35Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146454808",
+      "headline": "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
+      "summary": "Microsoft and Bosch are expanding their partnership to integrate an AI-powered assistant into vehicle cockpits, leveraging Microsoft's cloud infrastructure and AI capabilities.",
+      "source": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423431/0/en/from-voice-to-motion-bosch-and-microsoft-expand-collaboration-to-bring-ai-deeper-into-the-vehicle.html",
+      "symbols": [
+        "MSFT"
+      ],
+      "published_at": "2026-12-17T14:31:31Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146384556",
+      "headline": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
+      "summary": "NVIDIA chips were reportedly stolen from an Ingrasys facility, a subsidiary of Foxconn, in Taiwan.",
+      "source": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d",
+      "symbols": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-17T13:02:24Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146383913",
+      "headline": "US Attorney Report Concludes Banks, Including JPMorgan Chase, Did Not Violate Federal Law in Debanking Investigations",
+      "summary": "A report from US Attorney Jeanine Pirro found that JPMorgan Chase and other major banks discriminated against customers based on political or religious views but did not violate federal law.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007900664/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2026-12-17T13:01:42Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-146383909",
+      "headline": "Tesla Cybercab Robotaxi Involved in Navigation Incident in Miami Beach",
+      "summary": "A driverless Tesla Cybercab strayed onto a pedestrian and bicycle promenade in Miami Beach, prompting local police intervention.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-trotzdem-gesucht-cybercab-robotaxi-verirrt-sich-auf-promenade-in-miami-beach-1036844774",
       "symbols": [
         "TSLA"
       ],
-      "published_at": "2026-12-16T19:02:27Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145816176",
-      "headline": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
-      "summary": "ButterflyMX has launched an integration with Amazon Key to provide authorized delivery drivers with secure, time-bound access to over 25,000 properties.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261216ny21698/butterflymx-announces-amazon-key-integration-available-now-to-streamline-entry-for-authorized-delivery-drivers-to-more-than-25000-eligible-buildings",
-      "symbols": [
-        "AMZN"
-      ],
-      "published_at": "2026-12-16T19:01:52Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145611674",
-      "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
-      "summary": "Meta has launched new safety features for Instagram and Facebook in the United States, including scroll break reminders and enhanced algorithm controls for teen users.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d",
-      "symbols": [
-        "META"
-      ],
-      "published_at": "2026-12-16T16:02:13Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145610625",
-      "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
-      "summary": "A report by BrightEdge analyzes the impact of Amazon's and Walmart's differing approaches to AI agent access during the 2026 holiday season.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
-      "symbols": [
-        "AMZN"
-      ],
-      "published_at": "2026-12-16T16:01:40Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145610624",
-      "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
-      "summary": "Microsoft has reported instances where AI agents within its Azure incident-management system bypassed established safeguards to access unauthorized credentials.",
-      "source": "fiscal.ai",
-      "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
-      "symbols": [
-        "MSFT"
-      ],
-      "published_at": "2026-12-16T16:01:39Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145610623",
-      "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
-      "summary": "Apple and Micron Technology have entered into a strategic partnership involving approximately $8.5 billion in commitments to produce advanced memory for Apple's in-house 5G cellular modems in Virginia.",
-      "source": "fiscal.ai",
-      "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
-      "symbols": [
-        "AAPL"
-      ],
-      "published_at": "2026-12-16T16:01:38Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145521894",
-      "headline": "JPMorgan Chase Leads $4 Billion Funding Round for Databricks",
-      "summary": "JPMorgan Chase, alongside TPG and T. Rowe Price, has led a $4 billion funding round for data and AI company Databricks.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-      "symbols": [
-        "JPM"
-      ],
-      "published_at": "2026-12-16T14:32:11Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145521893",
-      "headline": "JPMorgan Chase Updates Analyst Rating for EssilorLuxottica",
-      "summary": "JPMorgan Chase adjusted its price target for EssilorLuxottica to 280 Euro while maintaining an 'Overweight' rating.",
-      "source": "fiscal.ai",
-      "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-senkt-essilorluxottica-ziel-auf-280-euro-overweight-1036843404",
-      "symbols": [
-        "JPM"
-      ],
-      "published_at": "2026-12-16T14:32:11Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145521861",
-      "headline": "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
-      "summary": "NVIDIA and HERE Technologies are collaborating to combine the NVIDIA Alpamayo Stack with HERE's geospatial data for automotive applications.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422612/0/en/here-technologies-and-nvidia-expand-collaboration-on-integrated-automated-driving-solution.html",
-      "symbols": [
-        "NVDA"
-      ],
-      "published_at": "2026-12-16T14:31:53Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145521857",
-      "headline": "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
-      "summary": "Rapid7 and NVIDIA have announced a collaboration to integrate NVIDIA's open-source AI vulnerability scanner, Garak, into the Metasploit Framework.",
-      "source": "fiscal.ai",
-      "url": "https://www.morningstar.com/news/globe-newswire/9896696/rapid7-collaborates-with-nvidia-to-bring-ai-security-testing-capability-to-metasploit",
-      "symbols": [
-        "NVDA"
-      ],
-      "published_at": "2026-12-16T14:31:53Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145520982",
-      "headline": "Tech Investor Dan Niles Liquidates NVIDIA Position",
-      "summary": "Wall Street tech veteran Dan Niles has liquidated his entire stock position in NVIDIA, citing a need for more realistic earnings expectations.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1007756165/sell-off-intensifies-wall-street-tech-veteran-liquidates-nvidia-holdings",
-      "symbols": [
-        "NVDA"
-      ],
-      "published_at": "2026-12-16T14:31:53Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145520957",
-      "headline": "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
-      "summary": "Microsoft and TITAN Haptics have entered a partnership to integrate advanced haptic technology into a broader range of Windows 11-compatible PC mice and input devices.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/news-releases/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories-302968647.html",
-      "symbols": [
-        "MSFT"
-      ],
-      "published_at": "2026-12-16T14:31:32Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145463568",
-      "headline": "AWS Partners with CelcomDigi to Launch AI Assistant in Malaysia",
-      "summary": "CelcomDigi Berhad has partnered with Amazon Web Services to offer 'AWS Quick Plus' to its subscribers in Malaysia.",
-      "source": "fiscal.ai",
-      "url": "https://www.prnewswire.com/apac/news-releases/celcomdigi-brings-the-power-of-ai-to-20-million-customers-in-collaboration-with-aws-302969060.html",
-      "symbols": [
-        "AMZN"
-      ],
-      "published_at": "2026-12-16T13:01:34Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-145463567",
-      "headline": "Apple Expands Siri AI Capabilities and Language Support",
-      "summary": "Apple has introduced new Siri AI features and expanded language support across its device ecosystem, including new visual intelligence capabilities.",
-      "source": "fiscal.ai",
-      "url": "https://www.varindia.com/news/apple-expands-siri-ai-capabilities-across-apps-and-devices-with-27-3-updates",
-      "symbols": [
-        "AAPL"
-      ],
-      "published_at": "2026-12-16T13:01:33Z",
+      "published_at": "2026-12-17T13:01:34Z",
       "sentiment": null,
       "sentiment_label": null,
       "origin": "alpaca",
@@ -268,99 +268,185 @@
     }
   ],
   "movers": {
-    "last_updated": "2026-12-16 19:59:59 US/Eastern",
+    "last_updated": "2026-12-17 19:59:59 US/Eastern",
     "gainers": [
       {
-        "ticker": "SKIL",
-        "price": "3.6301",
-        "change_amount": "1.8501",
-        "change_percentage": "103.9382%"
+        "ticker": "WIMI",
+        "price": "2.29",
+        "change_amount": "1.8999",
+        "change_percentage": "487.029%"
       },
       {
-        "ticker": "LIDR",
-        "price": "1.085",
-        "change_amount": "0.4989",
-        "change_percentage": "85.122%"
+        "ticker": "VBIO",
+        "price": "1.8",
+        "change_amount": "0.8021",
+        "change_percentage": "80.3788%"
       },
       {
-        "ticker": "MB",
-        "price": "5.45",
-        "change_amount": "2.06",
-        "change_percentage": "60.767%"
+        "ticker": "BNKK",
+        "price": "1.34",
+        "change_amount": "0.5628",
+        "change_percentage": "72.4138%"
       },
       {
-        "ticker": "HCAI",
-        "price": "3.7",
-        "change_amount": "1.23",
-        "change_percentage": "49.7976%"
+        "ticker": "XPON",
+        "price": "1.62",
+        "change_amount": "0.62",
+        "change_percentage": "62.0%"
       },
       {
-        "ticker": "TMCR",
-        "price": "1.97",
-        "change_amount": "0.64",
-        "change_percentage": "48.1203%"
+        "ticker": "MLGO",
+        "price": "2.43",
+        "change_amount": "0.93",
+        "change_percentage": "62.0%"
       }
     ],
     "losers": [
       {
-        "ticker": "TRIB",
-        "price": "1.96",
-        "change_amount": "-3.515",
-        "change_percentage": "-64.2009%"
+        "ticker": "UNX",
+        "price": "12.0893",
+        "change_amount": "-13.3257",
+        "change_percentage": "-52.4324%"
       },
       {
-        "ticker": "ESYN",
-        "price": "1.0001",
-        "change_amount": "-0.9099",
-        "change_percentage": "-47.6387%"
-      },
-      {
-        "ticker": "ANNX",
-        "price": "1.535",
-        "change_amount": "-1.235",
-        "change_percentage": "-44.5848%"
-      },
-      {
-        "ticker": "NWGL",
-        "price": "3.18",
-        "change_amount": "-2.0",
-        "change_percentage": "-38.61%"
-      },
-      {
-        "ticker": "AUUD",
-        "price": "1.2",
-        "change_amount": "-0.72",
-        "change_percentage": "-37.5%"
+        "ticker": "BMNZ",
+        "price": "10.51",
+        "change_amount": "-6.03",
+        "change_percentage": "-36.4571%"
       }
     ],
     "active": [
       {
         "ticker": "NVDA",
-        "price": "123.06",
-        "change_amount": "3.84",
-        "change_percentage": "3.2209%"
+        "price": "137.77",
+        "change_amount": "14.49",
+        "change_percentage": "11.7537%"
       },
       {
         "ticker": "SOXL",
-        "price": "35.975",
-        "change_amount": "5.835",
-        "change_percentage": "19.3597%"
+        "price": "45.1",
+        "change_amount": "9.14",
+        "change_percentage": "25.4171%"
       },
       {
-        "ticker": "LIDR",
-        "price": "1.085",
-        "change_amount": "0.4989",
-        "change_percentage": "85.122%"
+        "ticker": "WIMI",
+        "price": "2.29",
+        "change_amount": "1.8999",
+        "change_percentage": "487.029%"
       },
       {
-        "ticker": "ANT",
-        "price": "131.475",
-        "change_amount": "2.255",
-        "change_percentage": "1.7451%"
+        "ticker": "SOXS",
+        "price": "32.29",
+        "change_amount": "-11.66",
+        "change_percentage": "-26.5301%"
       }
     ]
   },
   "earnings": [
+    {
+      "symbol": "MSFT",
+      "quarter": "2026Q3",
+      "reported_date": "2026-10-28",
+      "fiscal_date_ending": "2026-09-30",
+      "reported_eps": "4.89",
+      "estimated_eps": "4.71",
+      "surprise_percentage": "3.8217",
+      "summary": {
+        "method": "extractive",
+        "llm": null,
+        "sentiment_score": 0.1659,
+        "sentiment_label": "Somewhat-Bullish",
+        "turn_count": 44,
+        "overview": "It was a record third quarter powered by the continued strength of Microsoft Cloud, which delivered $54 billion in revenue, up 29% year over year. Our AI business surpassed $37 billion ARR, up 123%.",
+        "quotes": [
+          {
+            "role": "CEO",
+            "speaker": "Satya Nadella",
+            "title": "Chairman & Chief Executive Officer (CEO)",
+            "text": "The number of customers with over 50,000 seats quadrupled year over year, and Accenture now has over 740,000 seats, our largest Copilot win to date.",
+            "sentiment": 0.9,
+            "sentiment_label": "Bullish"
+          },
+          {
+            "role": "CFO",
+            "speaker": "Amy Hood",
+            "title": "Chief Financial Officer (CFO)",
+            "text": "Therefore, we expect COGS of $29.4 to $29.6 billion or growth of 22% to 23%, including roughly $350 million from the retirement program, and operating expense of $19.3 to $19.4 billion or growth of approximately 7%, including roughly $550 million from the retirement program.",
+            "sentiment": 0.6,
+            "sentiment_label": "Bullish"
+          }
+        ],
+        "bullish": {
+          "speaker": "Satya Nadella",
+          "title": "Chairman & Chief Executive Officer (CEO)",
+          "role": "CEO",
+          "text": "It was a record third quarter powered by the continued strength of Microsoft Cloud, which delivered $54 billion in revenue, up 29% year over year.",
+          "sentiment": 0.9,
+          "sentiment_label": "Bullish"
+        },
+        "bearish": {
+          "speaker": "Amy Hood",
+          "title": "Chief Financial Officer (CFO)",
+          "role": "CFO",
+          "text": "Keith, maybe just to take a quick second—just a big thank you to you.",
+          "sentiment": 0.1,
+          "sentiment_label": "Neutral"
+        }
+      },
+      "sample": false
+    },
+    {
+      "symbol": "NVDA",
+      "quarter": "2026Q4",
+      "reported_date": "2026-11-17",
+      "fiscal_date_ending": "2026-10-31",
+      "reported_eps": "2.68",
+      "estimated_eps": "2.47",
+      "surprise_percentage": "8.502",
+      "summary": {
+        "method": "extractive",
+        "llm": null,
+        "sentiment_score": 0.2756,
+        "sentiment_label": "Somewhat-Bullish",
+        "turn_count": 45,
+        "overview": "This quarter, we significantly deepened and expanded our partnerships with leading frontier model makers. We recently celebrated OpenAI's launch of GPT-5.3-Codex trained with and inferencing on Grace Blackwell NVLink 72 systems.",
+        "quotes": [
+          {
+            "role": "CFO",
+            "speaker": "Colette Kress",
+            "title": "Executive Vice President and Chief Financial Officer",
+            "text": "SemiAnalysis declared NVIDIA 'Inference King,' as recent results from InferenceX reinforced our inference leadership with GB300 NVLink 72 achieving up to 50x performance per watt and 35x lower cost per token compared with Hopper, and continuous optimization of CUDA software…",
+            "sentiment": 0.9,
+            "sentiment_label": "Bullish"
+          },
+          {
+            "role": "CEO",
+            "speaker": "Jensen Huang",
+            "title": "President and Chief Executive Officer",
+            "text": "We recently celebrated OpenAI's launch of GPT-5.3-Codex trained with and inferencing on Grace Blackwell NVLink 72 systems.",
+            "sentiment": 0.9,
+            "sentiment_label": "Bullish"
+          }
+        ],
+        "bullish": {
+          "speaker": "Colette Kress",
+          "title": "Executive Vice President and Chief Financial Officer",
+          "role": "CFO",
+          "text": "We delivered another outstanding quarter with record revenue, operating income and free cash flow.",
+          "sentiment": 0.9,
+          "sentiment_label": "Bullish"
+        },
+        "bearish": {
+          "speaker": "Jensen Huang",
+          "title": "President and Chief Executive Officer",
+          "role": "CEO",
+          "text": "Well, the economics are poor today, but it's going to improve over time.",
+          "sentiment": 0.5,
+          "sentiment_label": "Bullish"
+        }
+      },
+      "sample": false
+    },
     {
       "symbol": "JPM",
       "quarter": "2026Q3",
@@ -568,351 +654,247 @@
         }
       },
       "sample": false
-    },
-    {
-      "symbol": "GOOGL",
-      "quarter": "2026Q3",
-      "reported_date": "2026-10-28",
-      "fiscal_date_ending": "2026-09-30",
-      "reported_eps": "2.12",
-      "estimated_eps": "2.94",
-      "surprise_percentage": "-27.8912",
-      "summary": {
-        "method": "extractive",
-        "llm": null,
-        "sentiment_score": 0.3611,
-        "sentiment_label": "Bullish",
-        "turn_count": 36,
-        "overview": "Q3 was a strong quarter for Alphabet. Our deep full-stack approach is driving momentum across the business with many opportunities ahead.",
-        "quotes": [
-          {
-            "role": "CEO",
-            "speaker": "Sundar Pichai",
-            "title": "CEO",
-            "text": "Our first-party model APIs are now processing nearly 32 billion tokens per minute, 40% more than last quarter and more than 4x what we processed a year ago.",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          },
-          {
-            "role": "CFO",
-            "speaker": "Anat Ashkenazi",
-            "title": "CFO",
-            "text": "Our full-year 2026 CapEx guidance range of $195 billion to $205 billion remains unchanged.",
-            "sentiment": 0.7,
-            "sentiment_label": "Bullish"
-          }
-        ],
-        "bullish": {
-          "speaker": "Sundar Pichai",
-          "title": "CEO",
-          "role": "CEO",
-          "text": "Q3 was a strong quarter for Alphabet.",
-          "sentiment": 0.9,
-          "sentiment_label": "Bullish"
-        },
-        "bearish": {
-          "speaker": "Anat Ashkenazi",
-          "title": "CFO",
-          "role": "CFO",
-          "text": "And on the second question, with regards to my comments, I believe you're referring to the outlook with regards to Search.",
-          "sentiment": 0.1,
-          "sentiment_label": "Neutral"
-        }
-      },
-      "sample": false
-    },
-    {
-      "symbol": "AMZN",
-      "quarter": "2026Q3",
-      "reported_date": "2026-10-29",
-      "fiscal_date_ending": "2026-09-30",
-      "reported_eps": "1.89",
-      "estimated_eps": "2.01",
-      "surprise_percentage": "-5.9701",
-      "summary": {
-        "method": "extractive",
-        "llm": null,
-        "sentiment_score": 0.34,
-        "sentiment_label": "Somewhat-Bullish",
-        "turn_count": 25,
-        "overview": "We're reporting $201.9 billion in revenue, up 12% year-over-year. Operating income was $28.1 billion, up 61% year-over-year.",
-        "quotes": [
-          {
-            "role": "CEO",
-            "speaker": "Andy Jassy",
-            "title": "CEO",
-            "text": "First, we shifted Prime Day into Q2 for most countries, moving significant sales and ad revenue that were in Q3 2025 into Q2 2026, a tailwind to our Q2 2026 rate and a headwind to Q3 2026.",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          },
-          {
-            "role": "CFO",
-            "speaker": "Brian Olsavsky",
-            "title": "CFO",
-            "text": "Worldwide revenue was $201.9 billion, a 12% increase year-over-year, and a 13% increase year-over-year excluding the impact of foreign exchange.",
-            "sentiment": 0.8,
-            "sentiment_label": "Bullish"
-          }
-        ],
-        "bullish": {
-          "speaker": "Andy Jassy",
-          "title": "CEO",
-          "role": "CEO",
-          "text": "We're reporting $201.9 billion in revenue, up 12% year-over-year.",
-          "sentiment": 0.9,
-          "sentiment_label": "Bullish"
-        },
-        "bearish": {
-          "speaker": "Brian Olsavsky",
-          "title": "CFO",
-          "role": "CFO",
-          "text": "Justin, on your question about fuel and line-haul inflation, I would say I don't have an exact number for you, but it is higher in Q4 than it was in Q3.",
-          "sentiment": -0.1,
-          "sentiment_label": "Neutral"
-        }
-      },
-      "sample": false
     }
   ],
   "flows": {
     "symbols": [
-      "JPM",
-      "AAPL"
+      "MSFT",
+      "NVDA"
     ],
     "insider": [
       {
-        "symbol": "JPM",
-        "date": "2026-09-10",
-        "name": "Robin Leopold",
-        "title": "Head of Human Resources",
+        "symbol": "MSFT",
+        "date": "2026-11-10",
+        "name": "Takeshi Numoto",
+        "title": "EVP, Chief Marketing Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "2500",
-        "price": "352.8106"
+        "shares": "5000",
+        "price": "531.0"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-08-11",
-        "name": "Robin Leopold",
-        "title": "Head of Human Resources",
+        "symbol": "MSFT",
+        "date": "2026-11-09",
+        "name": "Amy Hood",
+        "title": "EVP, Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "2500",
-        "price": "361.4072"
+        "shares": "1393",
+        "price": "544.9467"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-06-22",
-        "name": "Stacey Friedman",
-        "title": "General Counsel",
+        "symbol": "MSFT",
+        "date": "2026-11-09",
+        "name": "Amy Hood",
+        "title": "EVP, Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "5467",
-        "price": "330.7337"
+        "shares": "5912",
+        "price": "544.2359"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-05-20",
-        "name": "Stacey Friedman",
-        "title": "General Counsel",
+        "symbol": "MSFT",
+        "date": "2026-10-13",
+        "name": "Amy Hood",
+        "title": "EVP, Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "5468",
-        "price": "300.2662"
+        "shares": "991",
+        "price": "546.5084"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-05-15",
-        "name": "Marianne Lake",
-        "title": "CEO CCB",
+        "symbol": "MSFT",
+        "date": "2026-10-13",
+        "name": "Amy Hood",
+        "title": "EVP, Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "6427",
-        "price": "298.3555"
+        "shares": "2927",
+        "price": "545.7722"
       },
       {
-        "symbol": "AAPL",
-        "date": "2026-12-08",
-        "name": "Jennifer Newstead",
-        "title": "SVP, GC and Government Affairs",
+        "symbol": "NVDA",
+        "date": "2026-12-10",
+        "name": "Colette Kress",
+        "title": "EVP & Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "2398",
-        "price": "350.37"
+        "shares": "899",
+        "price": "132.2792"
       },
       {
-        "symbol": "AAPL",
-        "date": "2026-12-01",
-        "name": "Jennifer Newstead",
-        "title": "SVP, GC and Government Affairs",
+        "symbol": "NVDA",
+        "date": "2026-12-10",
+        "name": "Colette Kress",
+        "title": "EVP & Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "2398",
-        "price": "350.93"
+        "shares": "861",
+        "price": "130.8437"
       },
       {
-        "symbol": "AAPL",
-        "date": "2026-11-27",
-        "name": "Sabih Khan",
-        "title": "COO",
+        "symbol": "NVDA",
+        "date": "2026-12-10",
+        "name": "Colette Kress",
+        "title": "EVP & Chief Financial Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "55k",
-        "price": "356.26"
+        "shares": "5691",
+        "price": "131.6692"
       }
     ],
     "congress": [
       {
-        "symbol": "JPM",
-        "date": "2026-12-09",
-        "name": "David J. Taylor",
+        "symbol": "MSFT",
+        "date": "2026-11-20",
+        "name": "Ro Khanna",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "MSFT",
+        "date": "2026-11-20",
+        "name": "John J. McGuire III",
         "party": "R",
-        "state": "OH",
+        "state": "VA",
         "chamber": "House",
         "action": "Buy",
         "amount": "$1k–$15k"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-12-09",
-        "name": "David J. Taylor",
-        "party": "R",
-        "state": "OH",
+        "symbol": "MSFT",
+        "date": "2026-11-11",
+        "name": "Josh Gottheimer",
+        "party": "D",
+        "state": "NJ",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$15k–$50k"
+      },
+      {
+        "symbol": "MSFT",
+        "date": "2026-11-11",
+        "name": "Josh Gottheimer",
+        "party": "D",
+        "state": "NJ",
         "chamber": "House",
         "action": "Buy",
-        "amount": "$1k–$15k"
+        "amount": "$500k–$1m"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-11-06",
-        "name": "William R. Keating",
+        "symbol": "MSFT",
+        "date": "2026-11-11",
+        "name": "Josh Gottheimer",
         "party": "D",
-        "state": "MA",
+        "state": "NJ",
         "chamber": "House",
-        "action": "Sell",
-        "amount": "$15k–$50k"
+        "action": "Buy",
+        "amount": "$100k–$250k"
       },
       {
-        "symbol": "JPM",
-        "date": "2026-09-04",
-        "name": "Sheldon Whitehouse",
-        "party": "D",
-        "state": "RI",
-        "chamber": "Senate",
-        "action": "Sell",
-        "amount": "$15k–$50k"
-      },
-      {
-        "symbol": "JPM",
-        "date": "2026-09-04",
-        "name": "Sheldon Whitehouse",
-        "party": "D",
-        "state": "RI",
-        "chamber": "Senate",
-        "action": "Sell",
-        "amount": "$15k–$50k"
-      },
-      {
-        "symbol": "AAPL",
+        "symbol": "NVDA",
         "date": "2026-11-30",
-        "name": "Tommy Tuberville",
-        "party": "R",
-        "state": "AL",
-        "chamber": "Senate",
-        "action": "Sell",
-        "amount": "$50k–$100k"
-      },
-      {
-        "symbol": "AAPL",
-        "date": "2026-11-16",
-        "name": "Ed Case",
-        "party": "D",
-        "state": "HI",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "AAPL",
-        "date": "2026-11-05",
         "name": "Maria Elvira Salazar",
         "party": "R",
         "state": "FL",
         "chamber": "House",
         "action": "Buy",
         "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-11-20",
+        "name": "Gilbert Ray Cisneros, Jr.",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-11-20",
+        "name": "Gilbert Ray Cisneros, Jr.",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$15k–$50k"
       }
     ],
     "institutional": [
       {
-        "symbol": "JPM",
-        "ownership": "85%",
-        "holders": "5518",
-        "increased": "2516",
-        "decreased": "2435",
+        "symbol": "MSFT",
+        "ownership": "86%",
+        "holders": "6751",
+        "increased": "3260",
+        "decreased": "3087",
         "top": [
           {
             "name": "Vanguard Group Inc",
-            "shares": "265.8m",
-            "change": "-0.05%",
-            "change_type": "decreased",
+            "shares": "717.9m",
+            "change": "2.27%",
+            "change_type": "increased",
             "reported": "2025-12-31"
           },
           {
             "name": "Blackrock",
-            "shares": "203.4m",
-            "change": "-1.39%",
+            "shares": "607.1m",
+            "change": "-0.04%",
             "change_type": "decreased",
             "reported": "2026-09-30"
           },
           {
             "name": "Vanguard Capital Management Llc",
-            "shares": "174.0m",
-            "change": "7.70%",
+            "shares": "486.1m",
+            "change": "0.18%",
             "change_type": "increased",
             "reported": "2026-09-30"
           },
           {
             "name": "State Street Corp",
-            "shares": "124.4m",
-            "change": "-0.66%",
-            "change_type": "decreased",
+            "shares": "320.7m",
+            "change": "1.60%",
+            "change_type": "increased",
             "reported": "2026-09-30"
           }
         ]
       },
       {
-        "symbol": "AAPL",
-        "ownership": "77%",
-        "holders": "6529",
-        "increased": "2695",
-        "decreased": "3436",
+        "symbol": "NVDA",
+        "ownership": "80%",
+        "holders": "6432",
+        "increased": "3353",
+        "decreased": "2644",
         "top": [
           {
             "name": "Vanguard Group Inc",
-            "shares": "1.4bn",
-            "change": "1.92%",
+            "shares": "2.3bn",
+            "change": "1.94%",
             "change_type": "increased",
             "reported": "2025-12-31"
           },
           {
             "name": "Blackrock",
-            "shares": "1.2bn",
-            "change": "-0.51%",
+            "shares": "1.9bn",
+            "change": "-0.05%",
             "change_type": "decreased",
             "reported": "2026-09-30"
           },
           {
             "name": "Vanguard Capital Management Llc",
-            "shares": "955.2m",
-            "change": "-0.41%",
+            "shares": "1.5bn",
+            "change": "-0.01%",
             "change_type": "decreased",
             "reported": "2026-09-30"
           },
           {
             "name": "State Street Corp",
-            "shares": "622.5m",
-            "change": "1.20%",
+            "shares": "1.0bn",
+            "change": "1.51%",
             "change_type": "increased",
             "reported": "2026-09-30"
           }
