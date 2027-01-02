@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T03:05:57.161098Z",
-  "updated_london": "1 Jan 2027, 03:05 GMT",
+  "generated_at": "2027-01-02T02:51:53.518129Z",
+  "updated_london": "2 Jan 2027, 02:51 GMT",
   "timezone": "Europe/London",
   "sample": false,
   "stale": false,
@@ -26,6 +26,96 @@
   ],
   "mood": null,
   "news": [
+    {
+      "id": "alpaca-152974822",
+      "headline": "ARK Invest Reduces Holdings in Amazon",
+      "summary": "ARK Invest's funds, specifically ARKK and ARKW, sold a combined 25,869 shares of Amazon as part of a year-end 2026 portfolio rebalancing.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1008997102/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase",
+      "symbols": [
+        "AMZN"
+      ],
+      "published_at": "2027-01-02T01:01:21Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-152974760",
+      "headline": "Tesla Unveils Optimus Gen 3 Humanoid Robot Videos",
+      "summary": "Tesla released two videos showcasing its third-generation humanoid robot, Optimus, demonstrating tasks including a soccer match.",
+      "source": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1009003511/tesla-s-optimus-gen-3-is-finally-here-why-it",
+      "symbols": [
+        "TSLA"
+      ],
+      "published_at": "2027-01-02T00:01:25Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-152934185",
+      "headline": "JPMorgan Chase & Co. Files Voting Rights Notification for AIXTRON SE",
+      "summary": "JPMorgan Chase & Co. disclosed a change in its voting rights holdings in German semiconductor equipment manufacturer AIXTRON SE.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036858475",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2027-01-01T20:01:35Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-152924725",
+      "headline": "JPMorgan Chase & Co. Reports Change in Voting Rights in Siltronic AG",
+      "summary": "JPMorgan Chase & Co. has filed a regulatory disclosure regarding its voting rights in the German semiconductor company Siltronic AG.",
+      "source": "fiscal.ai",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-siltronic-ag-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036858219",
+      "symbols": [
+        "JPM"
+      ],
+      "published_at": "2027-01-01T19:01:33Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-152876436",
+      "headline": "SpaceXSI Launches Grok 5 Beta AI Model",
+      "summary": "SpaceXSI has launched the beta version of its Grok 5 AI model, which reportedly outperforms other models on engineering benchmarks developed using data from Tesla and SpaceX.",
+      "source": "fiscal.ai",
+      "url": "https://htsyndication.com/mint/article/spacexsi-launches-grok-5-beta%3A-elon-musk-claims-ai-model-beats-claude-opus-5.6-in-tesla-and-spacex-engineering-tests/107586237",
+      "symbols": [
+        "TSLA"
+      ],
+      "published_at": "2027-01-01T12:31:37Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
+    {
+      "id": "alpaca-152873222",
+      "headline": "New E-commerce Consumer Protection Rules Take Effect in India",
+      "summary": "As of January 1, 2027, new government regulations under the Consumer Protection (E-commerce) Amendment Rules, 2026, have been implemented in India, requiring e-commerce platforms like Amazon to provide accurate pricing and discount information to customers.",
+      "source": "fiscal.ai",
+      "url": "https://htsyndication.com/hindustan-delhi/article/amazon-flipkart-%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%B6%E0%A5%89%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97--%E0%A4%A8%E0%A4%8F-%E0%A4%B8%E0%A4%BE%E0%A4%B2-%E0%A4%B8%E0%A5%87-%E0%A4%AC%E0%A4%A6%E0%A4%B2-%E0%A4%97%E0%A4%8F-%E0%A4%AF%E0%A5%87-5-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%2C-%E0%A4%85%E0%A4%AC-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AE-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82-%E0%A4%B9%E0%A5%8B%E0%A4%97%E0%A4%BE-%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE/107586979",
+      "symbols": [
+        "AMZN"
+      ],
+      "published_at": "2027-01-01T11:31:29Z",
+      "sentiment": null,
+      "sentiment_label": null,
+      "origin": "alpaca",
+      "sample": false
+    },
     {
       "id": "alpaca-152858018",
       "headline": "J.P. Morgan Asset Management Announces Final 2026 Annual Reinvested Capital Gains Distributions",
@@ -175,96 +265,6 @@
       "sentiment_label": null,
       "origin": "alpaca",
       "sample": false
-    },
-    {
-      "id": "alpaca-152672911",
-      "headline": "Federal Judge Denies Meta's Bid to Block California Child Safety Law",
-      "summary": "A federal judge rejected a request from Meta, Google, and TikTok to block a California law that restricts addictive social media features for users under 16.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/news/Meta-Google-TikTok-Lose-Bid-to-Block-California-s-Child-Social-Media-Law-55033555/?utm_medium=RSS&utm_source=googlenews&utm_content=20261231",
-      "symbols": [
-        "META"
-      ],
-      "published_at": "2026-12-31T19:01:35Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-152574987",
-      "headline": "J.P. Morgan Asset Management Announces Final December 2026 Distributions for JPMorgan ETFs",
-      "summary": "J.P. Morgan Asset Management has declared the final cash distributions for its exchange-traded funds (ETFs) for the month of December 2026.",
-      "source": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428888/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-pour-les-fnb-jpmorgan.html",
-      "symbols": [
-        "JPM"
-      ],
-      "published_at": "2026-12-31T16:01:37Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-152499113",
-      "headline": "Meta Platforms Reaches Settlement with Michigan Attorney General Regarding Child-Safety Reforms",
-      "summary": "Meta Platforms has entered into an agreement with the Michigan Attorney General to implement child-safety reforms on its Facebook and Instagram platforms, with the state set to receive at least $171 million.",
-      "source": "fiscal.ai",
-      "url": "https://www.michigan.gov/ag/news/press-releases/2026/12/31/ag-nessel-touts-key-accomplishments-during-her-tenure",
-      "symbols": [
-        "META"
-      ],
-      "published_at": "2026-12-31T13:02:21Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-152499112",
-      "headline": "Meta Platforms Insider Executes Stock Sale",
-      "summary": "A Meta Platforms insider sold shares of the company's Class A common stock valued at approximately $1.06 million, according to a recent SEC filing.",
-      "source": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/meta-platforms-insider-sold-shares-worth-1-063-979-according-to-a-recent-sec-filing-ce7959d9d88ef72d",
-      "symbols": [
-        "META"
-      ],
-      "published_at": "2026-12-31T13:02:21Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-152498844",
-      "headline": "JPMorgan Chase & Co. Issues Buy Rating for Southwest Airlines Co.",
-      "summary": "JPMorgan Chase & Co. has assigned a buy rating to Southwest Airlines Co. and adjusted its price target for the airline's stock.",
-      "source": "fiscal.ai",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/southwest-airlines-co-jpmorgan-chase-gibt-eine-kauf-bewertung-ab-ce7959d9db88ff2d",
-      "symbols": [
-        "JPM"
-      ],
-      "published_at": "2026-12-31T13:01:53Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
-    },
-    {
-      "id": "alpaca-152498836",
-      "headline": "Baird Analysts Outline 2027 Catalysts for Tesla",
-      "summary": "Baird analysts highlighted several key milestones for Tesla in 2027, including the expansion of robotaxi services and the ramp-up of Optimus robot manufacturing.",
-      "source": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1008940717/auto-transport-roundup-market-talk",
-      "symbols": [
-        "TSLA"
-      ],
-      "published_at": "2026-12-31T13:01:32Z",
-      "sentiment": null,
-      "sentiment_label": null,
-      "origin": "alpaca",
-      "sample": false
     }
   ],
   "movers": {
@@ -337,6 +337,110 @@
     ]
   },
   "earnings": [
+    {
+      "symbol": "JPM",
+      "quarter": "2026Q3",
+      "reported_date": "2026-10-13",
+      "fiscal_date_ending": "2026-09-30",
+      "reported_eps": "5.75",
+      "estimated_eps": "5.94",
+      "surprise_percentage": "-3.1987",
+      "summary": {
+        "method": "extractive",
+        "llm": null,
+        "sentiment_score": 0.1065,
+        "sentiment_label": "Neutral",
+        "turn_count": 92,
+        "overview": "Internally, we use agents to do things here, and we are going to continue to do that. We will use them for customers, but our focus will always be to do a great job for customers.",
+        "quotes": [
+          {
+            "role": "CFO",
+            "speaker": "Jeremy Barnum",
+            "title": "CFO",
+            "text": "AUM of $5.2 trillion was up 13% year on year, and client assets of $7.9 trillion were up 15% year on year, driven by continued net inflows and higher market levels.",
+            "sentiment": 0.8,
+            "sentiment_label": "Bullish"
+          },
+          {
+            "role": "CEO",
+            "speaker": "James Dimon",
+            "title": "Chairman and CEO",
+            "text": "We have something across my desk that alone is over $10 billion or $20 billion of financing in one country.",
+            "sentiment": 0.8,
+            "sentiment_label": "Bullish"
+          }
+        ],
+        "bullish": {
+          "speaker": "Jeremy Barnum",
+          "title": "CFO",
+          "role": "CFO",
+          "text": "Thank you very much, and good morning, everyone.",
+          "sentiment": 0.8,
+          "sentiment_label": "Bullish"
+        },
+        "bearish": {
+          "speaker": "Jeremy Barnum",
+          "title": "CFO",
+          "role": "CFO",
+          "text": "Yeah, it is a really good question, right?",
+          "sentiment": 0.0,
+          "sentiment_label": "Neutral"
+        }
+      },
+      "sample": false
+    },
+    {
+      "symbol": "AAPL",
+      "quarter": "2026Q3",
+      "reported_date": "2026-11-02",
+      "fiscal_date_ending": "2026-09-30",
+      "reported_eps": "2.05",
+      "estimated_eps": "1.98",
+      "surprise_percentage": "3.5354",
+      "summary": {
+        "method": "extractive",
+        "llm": null,
+        "sentiment_score": 0.1328,
+        "sentiment_label": "Neutral",
+        "turn_count": 61,
+        "overview": "Good afternoon, everyone, thanks for joining the call. Today, Apple is pleased to report $109.4 billion in revenue, up 16% from a year ago and a June quarter record.",
+        "quotes": [
+          {
+            "role": "CEO",
+            "speaker": "Tim Cook",
+            "title": "Chief Executive Officer",
+            "text": "In the six and a half years since launch, Apple TV has earned more than 850 wins and nearly 3,800 nominations.",
+            "sentiment": 0.9,
+            "sentiment_label": "Bullish"
+          },
+          {
+            "role": "CFO",
+            "speaker": "Kevan Parekh",
+            "title": "Chief Financial Officer",
+            "text": "Finally, today, our board of directors has declared a cash dividend of $0.27 per share of common stock payable on August 13th, 2026, to shareholders of record as of August 10th, 2026.",
+            "sentiment": 0.3,
+            "sentiment_label": "Somewhat-Bullish"
+          }
+        ],
+        "bullish": {
+          "speaker": "Tim Cook",
+          "title": "Chief Executive Officer",
+          "role": "CEO",
+          "text": "Good afternoon, everyone, thanks for joining the call.",
+          "sentiment": 0.9,
+          "sentiment_label": "Bullish"
+        },
+        "bearish": {
+          "speaker": "Tim Cook",
+          "title": "Chief Executive Officer",
+          "role": "CEO",
+          "text": "Let me back up and talk about memory in general, because I know this is a subject on many of your minds.",
+          "sentiment": 0.0,
+          "sentiment_label": "Neutral"
+        }
+      },
+      "sample": false
+    },
     {
       "symbol": "META",
       "quarter": "2026Q3",
@@ -544,276 +648,172 @@
         }
       },
       "sample": false
-    },
-    {
-      "symbol": "MSFT",
-      "quarter": "2026Q3",
-      "reported_date": "2026-10-28",
-      "fiscal_date_ending": "2026-09-30",
-      "reported_eps": "4.89",
-      "estimated_eps": "4.71",
-      "surprise_percentage": "3.8217",
-      "summary": {
-        "method": "extractive",
-        "llm": null,
-        "sentiment_score": 0.1659,
-        "sentiment_label": "Somewhat-Bullish",
-        "turn_count": 44,
-        "overview": "It was a record third quarter powered by the continued strength of Microsoft Cloud, which delivered $54 billion in revenue, up 29% year over year. Our AI business surpassed $37 billion ARR, up 123%.",
-        "quotes": [
-          {
-            "role": "CEO",
-            "speaker": "Satya Nadella",
-            "title": "Chairman & Chief Executive Officer (CEO)",
-            "text": "The number of customers with over 50,000 seats quadrupled year over year, and Accenture now has over 740,000 seats, our largest Copilot win to date.",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          },
-          {
-            "role": "CFO",
-            "speaker": "Amy Hood",
-            "title": "Chief Financial Officer (CFO)",
-            "text": "Therefore, we expect COGS of $29.4 to $29.6 billion or growth of 22% to 23%, including roughly $350 million from the retirement program, and operating expense of $19.3 to $19.4 billion or growth of approximately 7%, including roughly $550 million from the retirement program.",
-            "sentiment": 0.6,
-            "sentiment_label": "Bullish"
-          }
-        ],
-        "bullish": {
-          "speaker": "Satya Nadella",
-          "title": "Chairman & Chief Executive Officer (CEO)",
-          "role": "CEO",
-          "text": "It was a record third quarter powered by the continued strength of Microsoft Cloud, which delivered $54 billion in revenue, up 29% year over year.",
-          "sentiment": 0.9,
-          "sentiment_label": "Bullish"
-        },
-        "bearish": {
-          "speaker": "Amy Hood",
-          "title": "Chief Financial Officer (CFO)",
-          "role": "CFO",
-          "text": "Keith, maybe just to take a quick second—just a big thank you to you.",
-          "sentiment": 0.1,
-          "sentiment_label": "Neutral"
-        }
-      },
-      "sample": false
-    },
-    {
-      "symbol": "NVDA",
-      "quarter": "2026Q4",
-      "reported_date": "2026-11-17",
-      "fiscal_date_ending": "2026-10-31",
-      "reported_eps": "2.68",
-      "estimated_eps": "2.47",
-      "surprise_percentage": "8.502",
-      "summary": {
-        "method": "extractive",
-        "llm": null,
-        "sentiment_score": 0.2756,
-        "sentiment_label": "Somewhat-Bullish",
-        "turn_count": 45,
-        "overview": "This quarter, we significantly deepened and expanded our partnerships with leading frontier model makers. We recently celebrated OpenAI's launch of GPT-5.3-Codex trained with and inferencing on Grace Blackwell NVLink 72 systems.",
-        "quotes": [
-          {
-            "role": "CFO",
-            "speaker": "Colette Kress",
-            "title": "Executive Vice President and Chief Financial Officer",
-            "text": "SemiAnalysis declared NVIDIA 'Inference King,' as recent results from InferenceX reinforced our inference leadership with GB300 NVLink 72 achieving up to 50x performance per watt and 35x lower cost per token compared with Hopper, and continuous optimization of CUDA software…",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          },
-          {
-            "role": "CEO",
-            "speaker": "Jensen Huang",
-            "title": "President and Chief Executive Officer",
-            "text": "We recently celebrated OpenAI's launch of GPT-5.3-Codex trained with and inferencing on Grace Blackwell NVLink 72 systems.",
-            "sentiment": 0.9,
-            "sentiment_label": "Bullish"
-          }
-        ],
-        "bullish": {
-          "speaker": "Colette Kress",
-          "title": "Executive Vice President and Chief Financial Officer",
-          "role": "CFO",
-          "text": "We delivered another outstanding quarter with record revenue, operating income and free cash flow.",
-          "sentiment": 0.9,
-          "sentiment_label": "Bullish"
-        },
-        "bearish": {
-          "speaker": "Jensen Huang",
-          "title": "President and Chief Executive Officer",
-          "role": "CEO",
-          "text": "Well, the economics are poor today, but it's going to improve over time.",
-          "sentiment": 0.5,
-          "sentiment_label": "Bullish"
-        }
-      },
-      "sample": false
     }
   ],
   "flows": {
     "symbols": [
-      "META",
-      "TSLA"
+      "JPM",
+      "AAPL"
     ],
     "insider": [
       {
-        "symbol": "META",
-        "date": "2026-12-21",
-        "name": "Javier Olivan",
-        "title": "Chief Operating Officer",
+        "symbol": "JPM",
+        "date": "2026-09-10",
+        "name": "Robin Leopold",
+        "title": "Head of Human Resources",
         "action": "Sale",
         "code": "S",
-        "shares": "837",
-        "price": "725.0"
+        "shares": "2500",
+        "price": "352.8106"
       },
       {
-        "symbol": "META",
-        "date": "2026-12-21",
-        "name": "Javier Olivan",
-        "title": "Chief Operating Officer",
+        "symbol": "JPM",
+        "date": "2026-08-11",
+        "name": "Robin Leopold",
+        "title": "Head of Human Resources",
         "action": "Sale",
         "code": "S",
-        "shares": "408",
-        "price": "725.0"
+        "shares": "2500",
+        "price": "361.4072"
       },
       {
-        "symbol": "META",
-        "date": "2026-12-21",
-        "name": "Javier Olivan",
-        "title": "Chief Operating Officer",
+        "symbol": "JPM",
+        "date": "2026-06-22",
+        "name": "Stacey Friedman",
+        "title": "General Counsel",
         "action": "Sale",
         "code": "S",
-        "shares": "57",
-        "price": "725.0"
+        "shares": "5467",
+        "price": "330.7337"
       },
       {
-        "symbol": "META",
-        "date": "2026-12-21",
-        "name": "Javier Olivan",
-        "title": "Chief Operating Officer",
+        "symbol": "JPM",
+        "date": "2026-05-20",
+        "name": "Stacey Friedman",
+        "title": "General Counsel",
         "action": "Sale",
         "code": "S",
-        "shares": "82",
-        "price": "725.0"
+        "shares": "5468",
+        "price": "300.2662"
       },
       {
-        "symbol": "META",
-        "date": "2026-12-14",
-        "name": "Javier Olivan",
-        "title": "Chief Operating Officer",
+        "symbol": "JPM",
+        "date": "2026-05-15",
+        "name": "Marianne Lake",
+        "title": "CEO CCB",
         "action": "Sale",
         "code": "S",
-        "shares": "57",
-        "price": "686.82"
+        "shares": "6427",
+        "price": "298.3555"
       },
       {
-        "symbol": "TSLA",
-        "date": "2026-12-14",
-        "name": "Xiaotong Zhu",
-        "title": "SVP",
+        "symbol": "AAPL",
+        "date": "2026-12-29",
+        "name": "Jennifer Newstead",
+        "title": "SVP, GC and Government Affairs",
         "action": "Sale",
         "code": "S",
-        "shares": "20k",
-        "price": "363.701"
+        "shares": "2480",
+        "price": "344.24"
       },
       {
-        "symbol": "TSLA",
-        "date": "2026-12-14",
-        "name": "Xiaotong Zhu",
-        "title": "SVP",
+        "symbol": "AAPL",
+        "date": "2026-12-22",
+        "name": "Jennifer Newstead",
+        "title": "SVP, GC and Government Affairs",
         "action": "Sale",
         "code": "S",
-        "shares": "13k",
-        "price": "366.149"
+        "shares": "2480",
+        "price": "345.04"
       },
       {
-        "symbol": "TSLA",
-        "date": "2026-12-07",
-        "name": "Vaibhav Taneja",
-        "title": "Chief Financial Officer",
+        "symbol": "AAPL",
+        "date": "2026-12-16",
+        "name": "Ben Borders",
+        "title": "Principal Accounting Officer",
         "action": "Sale",
         "code": "S",
-        "shares": "2897.5",
-        "price": "364.722"
+        "shares": "114",
+        "price": "326.64"
       }
     ],
     "congress": [
       {
-        "symbol": "META",
-        "date": "2026-11-30",
-        "name": "Maria Elvira Salazar",
+        "symbol": "JPM",
+        "date": "2026-12-15",
+        "name": "Kevin Hern",
         "party": "R",
-        "state": "FL",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "META",
-        "date": "2026-11-12",
-        "name": "Hon. Lucia Kay Ms McBath",
-        "party": "",
-        "state": "",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "META",
-        "date": "2026-11-09",
-        "name": "Hon. Lucia Kay Ms McBath",
-        "party": "",
-        "state": "",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "META",
-        "date": "2026-11-05",
-        "name": "Maria Elvira Salazar",
-        "party": "R",
-        "state": "FL",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "META",
-        "date": "2026-10-21",
-        "name": "Shelley Moore Capito",
-        "party": "R",
-        "state": "WV",
-        "chamber": "Senate",
-        "action": "Sell",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "TSLA",
-        "date": "2026-11-20",
-        "name": "Gilbert Ray Cisneros, Jr.",
-        "party": "D",
-        "state": "CA",
-        "chamber": "House",
-        "action": "Buy",
-        "amount": "$1k–$15k"
-      },
-      {
-        "symbol": "TSLA",
-        "date": "2026-11-09",
-        "name": "Ro Khanna",
-        "party": "D",
-        "state": "CA",
+        "state": "OK",
         "chamber": "House",
         "action": "Sell",
         "amount": "$15k–$50k"
       },
       {
-        "symbol": "TSLA",
-        "date": "2026-10-20",
-        "name": "Hon. Lucia Kay Ms McBath",
-        "party": "",
-        "state": "",
+        "symbol": "JPM",
+        "date": "2026-12-14",
+        "name": "Kevin Hern",
+        "party": "R",
+        "state": "OK",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$15k–$50k"
+      },
+      {
+        "symbol": "JPM",
+        "date": "2026-12-09",
+        "name": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "action": "Buy",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "JPM",
+        "date": "2026-12-09",
+        "name": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "action": "Buy",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "JPM",
+        "date": "2026-11-06",
+        "name": "William R. Keating",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$15k–$50k"
+      },
+      {
+        "symbol": "AAPL",
+        "date": "2026-12-11",
+        "name": "Dan Newhouse",
+        "party": "R",
+        "state": "WA",
+        "chamber": "House",
+        "action": "Sell",
+        "amount": "$1k–$15k"
+      },
+      {
+        "symbol": "AAPL",
+        "date": "2026-11-30",
+        "name": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "chamber": "Senate",
+        "action": "Sell",
+        "amount": "$50k–$100k"
+      },
+      {
+        "symbol": "AAPL",
+        "date": "2026-11-16",
+        "name": "Ed Case",
+        "party": "D",
+        "state": "HI",
         "chamber": "House",
         "action": "Buy",
         "amount": "$1k–$15k"
@@ -821,74 +821,74 @@
     ],
     "institutional": [
       {
-        "symbol": "META",
-        "ownership": "88%",
-        "holders": "5665",
-        "increased": "2895",
-        "decreased": "2339",
+        "symbol": "JPM",
+        "ownership": "85%",
+        "holders": "5518",
+        "increased": "2516",
+        "decreased": "2435",
         "top": [
           {
             "name": "Vanguard Group Inc",
-            "shares": "200.0m",
-            "change": "3.77%",
-            "change_type": "increased",
+            "shares": "265.8m",
+            "change": "-0.05%",
+            "change_type": "decreased",
             "reported": "2025-12-31"
           },
           {
             "name": "Blackrock",
-            "shares": "173.6m",
-            "change": "0.14%",
-            "change_type": "increased",
+            "shares": "203.4m",
+            "change": "-1.39%",
+            "change_type": "decreased",
             "reported": "2026-09-30"
           },
           {
             "name": "Vanguard Capital Management Llc",
-            "shares": "144.3m",
-            "change": "0.63%",
-            "change_type": "increased",
-            "reported": "2026-09-30"
-          },
-          {
-            "name": "Fmr Llc",
-            "shares": "101.4m",
-            "change": "5.76%",
-            "change_type": "increased",
-            "reported": "2026-09-30"
-          }
-        ]
-      },
-      {
-        "symbol": "TSLA",
-        "ownership": "50%",
-        "holders": "4654",
-        "increased": "2290",
-        "decreased": "1800",
-        "top": [
-          {
-            "name": "Vanguard Group Inc",
-            "shares": "258.9m",
-            "change": "2.59%",
-            "change_type": "increased",
-            "reported": "2025-12-31"
-          },
-          {
-            "name": "Blackrock",
-            "shares": "214.2m",
-            "change": "0.04%",
-            "change_type": "increased",
-            "reported": "2026-09-30"
-          },
-          {
-            "name": "Vanguard Capital Management Llc",
-            "shares": "184.7m",
-            "change": "0.35%",
+            "shares": "174.0m",
+            "change": "7.70%",
             "change_type": "increased",
             "reported": "2026-09-30"
           },
           {
             "name": "State Street Corp",
-            "shares": "118.8m",
-            "change": "1.12%",
+            "shares": "124.4m",
+            "change": "-0.66%",
+            "change_type": "decreased",
+            "reported": "2026-09-30"
+          }
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "ownership": "77%",
+        "holders": "6529",
+        "increased": "2695",
+        "decreased": "3436",
+        "top": [
+          {
+            "name": "Vanguard Group Inc",
+            "shares": "1.4bn",
+            "change": "1.92%",
+            "change_type": "increased",
+            "reported": "2025-12-31"
+          },
+          {
+            "name": "Blackrock",
+            "shares": "1.2bn",
+            "change": "-0.51%",
+            "change_type": "decreased",
+            "reported": "2026-09-30"
+          },
+          {
+            "name": "Vanguard Capital Management Llc",
+            "shares": "955.2m",
+            "change": "-0.41%",
+            "change_type": "decreased",
+            "reported": "2026-09-30"
+          },
+          {
+            "name": "State Street Corp",
+            "shares": "622.5m",
+            "change": "1.20%",
             "change_type": "increased",
             "reported": "2026-09-30"
           }
